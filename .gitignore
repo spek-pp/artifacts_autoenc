@@ -1,0 +1,26 @@
+# Python caches and environments
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Local scratch / OS files
+.scratch.md
+.DS_Store
+
+# Generated training and evaluation outputs
+runs/
+
+# Raw and generated datasets (STLs, point clouds, caches)
+data/
+*.stl
+*.obj
+*.npy
+*.npz
+
+# Common archive outputs
+*.zip
+*.tar
+*.gz

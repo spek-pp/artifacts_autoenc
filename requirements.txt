@@ -1,0 +1,11 @@
+torch
+torch_geometric
+trimesh
+numpy
+pandas
+tqdm
+pytest
+matplotlib
+scikit-learn
+umap-learn
+plotly
