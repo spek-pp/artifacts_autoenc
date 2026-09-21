@@ -24,3 +24,9 @@ data/
 *.zip
 *.tar
 *.gz
+
+# Generated visualisations (gifs/mp4, 180 MB)
+outputs/
+
+# Local Claude Code settings
+.claude/settings.local.json
